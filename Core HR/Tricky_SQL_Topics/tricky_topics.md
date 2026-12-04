@@ -1,7 +1,5 @@
 # Oracle SQL — Tricky Topics Study Guide
 
-Last updated: Dec 2, 2026
-
 ## How to use this guide
 
 This guide covers the Oracle SQL topics that most often catch people out in assessments and interviews. Your four topics come first, then eight related traps. Each section explains the idea, shows syntax and runnable examples, and ends with the traps examiners like to test. A one-page cheat sheet and 20 practice questions are at the end.
@@ -779,3 +777,7 @@ Try all 20 before scrolling to the answers. Most are "predict the output" questi
 18. **No and no.** TRUNCATE is DDL with an implicit commit, and it does not fire DML triggers.
 19. Salary greater than the **highest** salary in department 60. (If that subquery returned no rows, the condition would be TRUE for every row.)
 20. ROWNUM is assigned before ORDER BY, so it takes any 3 rows and then sorts them. Rewrite: `SELECT * FROM (SELECT * FROM employees ORDER BY salary DESC) WHERE ROWNUM <= 3;` or `... ORDER BY salary DESC FETCH FIRST 3 ROWS ONLY;`
+
+
+
+https://fa-esdu-dev9-saasfademo1.ds-fa.oraclepdemos.com/hcmRestApi/resources/11.13.18.05/workers?q=PersonNumber='10' and DateOfBirth is null&limit=5&fields=PersonNumber,DisplayName;names:FirstName,LastName;emails:EmailType,EmailAddress,PrimaryFlag;phones:PhoneType,CountryCodeNumber,AreaCode,PhoneNumber;workRelationships:LegalEmployerName,StartDate,TerminationDate,PrimaryFlag;workRelationships.assignments:AssignmentNumber,DepartmentName,LocationCode,PrimaryFlag&onlyData=true&expand=workRelationships.assignments.gradeSteps&expand=all&expand=emails&orderBy=PersonNumber:asc&offset=10&q=PersonNumber='10' and emails.EmailAddress like '%cognizant%
