@@ -641,5 +641,3 @@ Fixes          = single decode, otherwise = xml, lower-case(format), enclose ",
 ### Final tip
 
 For any "BIP vs X" question, structure the answer as **volume → number of calls → who owns the logic → security → limits**. For any failure scenario: **what happens → why → how I'd detect it → how I'd fix it**. That's how a senior person thinks, and it's what the interviewer is listening for.
-
-All the best, Aesh. 🚀
