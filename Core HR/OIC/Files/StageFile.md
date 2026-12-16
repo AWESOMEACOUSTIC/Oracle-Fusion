@@ -794,7 +794,3 @@ CLASSIC PATTERNS
 6. Why must the Zip output directory differ from the directory being zipped?
 7. Which schema type is not supported in segmented reads?
 
-If you can answer all 7 confidently, you're interview-ready on Stage File. 🚀
-
----
-*Reference: Oracle Integration 3 documentation, "Process Files in Scheduled Integrations with a Stage File Action" and related topics. Limits are as documented at the time of writing and may change between releases.*
